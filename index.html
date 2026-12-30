@@ -248,6 +248,7 @@
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://dylandoesai.github.io/assets/preview-player.css" />
 </head>
 <body>
 
@@ -293,7 +294,11 @@
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-cyan" href="#merch">
+          <a class="btn btn-cyan" href="#preview">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><polygon points="6,4 20,12 6,20" fill="currentColor"/></svg>
+            Play the 60-Second Preview
+          </a>
+          <a class="btn btn-ghost" href="#merch">
             Shop Below the Trench Merch &rarr;
           </a>
           <a class="btn btn-ghost" href="#novel">
@@ -318,6 +323,35 @@
     </div>
   </section>
 
+<!-- PREVIEW START -->
+  <section id="preview" class="section section-carbon pv-section" aria-labelledby="preview-h">
+    <div class="container">
+        <h2 id="preview-h">Press play</h2>
+        <p class="pv-lead">The moment sonar chief Marcus Vance hears something that should be impossible. About a minute. No app and no sign-up.</p>
+        <article class="pv pv-wide">
+            <div class="pv-top">
+              <img class="pv-art" src="assets/ep01-cover.webp" alt="Below the Trench: Crush Depth cover art" width="700" height="700" />
+              <div>
+                <p class="pv-kicker">Season 1, Episode 1</p>
+                <h3>Below the Trench: Crush Depth</h3>
+                <p class="pv-hook">A silent craft dives at Mach 6 toward four miles of solid rock. The sonar chief is listening for the impact.</p>
+              </div>
+            </div>
+            <div class="pv-ui" hidden>
+              <button class="pv-btn" type="button" aria-label="Play Below the Trench: Crush Depth"><svg class="pv-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="pv-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h4.5v15H6zM13.5 4.5H18v15h-4.5z"/></svg></button>
+              <div>
+                <input class="pv-bar" type="range" min="0" max="61.15" step="0.1" value="0" aria-label="Position in the preview" />
+                <div class="pv-time"><span class="pv-now">0:00</span><span class="pv-len">1:01</span></div>
+              </div>
+            </div>
+            <audio controls preload="metadata" src="assets/below_the_trench_s1e1_preview.mp3" aria-label="Below the Trench: Crush Depth, 60-second preview"></audio>
+            <p class="pv-status"><strong>60-Second Preview — AI-Generated Cast Voices.</strong> Season 1 — All 6 Episodes Mastered (107 min), Coming to Feeds Soon.</p>
+            <div class="pv-cta"><a class="pv-buy" href="https://sparksagas.printful.me" target="_blank" rel="noopener">Shop the merch</a><a class="pv-shop" href="#novel">The novel, coming soon to Amazon</a></div>
+          </article>
+        <p class="pv-more"><a href="#season-1">See the Season 1 episode guide &darr;</a></p>
+    </div>
+  </section>
+<!-- PREVIEW END -->
   <!-- SECTION 1: THE NOVEL -->
   <section id="novel" class="section">
     <div class="container">
@@ -432,7 +466,7 @@
       <div class="status-panel">
         <div>
           <span class="eyebrow" style="margin-bottom:6px;">03 // Audio Drama</span>
-          <h3>Season 1: 6 Episodes Mastered — Coming Soon</h3>
+          <h3>Season 1 — All 6 Episodes Mastered (107 min), Coming to Feeds Soon</h3>
           <p>Long before the Flood, an ancient branch of humanity took everything it knew under the Pacific and sealed the door. It has watched over us ever since, and we remembered it as gods and as Atlantis. Season 1 follows both sides of that door, from the first dive to the day we knock and they have to decide what to do about us.</p>
         </div>
         <a class="btn btn-cyan" href="https://dylandoesai.github.io/audio-dramas/#below-the-trench">Open the Episode Guide &rarr;</a>
@@ -670,5 +704,6 @@
       });
     })();
   </script>
+  <script src="https://dylandoesai.github.io/assets/preview-player.js"></script>
 </body>
 </html>
